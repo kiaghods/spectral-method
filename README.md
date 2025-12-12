@@ -1,6 +1,6 @@
 # Fast and Well-Conditioned Spectral Method
 
-This repository contains a Python reimplementation of the ultraspherical spectral method for solving boundary value problems (BVPs), originally proposed by Olver & Townsend (2013), as part of the following [White Paper](https://kiaghods.com/assets/pdfs/SpectralMethod.pdf)!
+This repository contains a Python reimplementation of the ultraspherical spectral method for solving boundary value problems (BVPs), originally proposed by Olver & Townsend (2013), as part of the following [White Paper](https://kiaghods.com/assets/pdfs/[Re]SpectralMethod.pdf)!
 
 ## Overview
 
